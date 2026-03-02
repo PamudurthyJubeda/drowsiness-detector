@@ -58,9 +58,9 @@ Contributions are welcome! Fork the repo and open a pull request.
 
 ## Author
 
-**D. Shafiya Banu**
+**P. Jubeda**
 
 ## Contact
 
 For any questions or feedback, feel free to reach out via  
-GitHub: [@ShafiyaBanu](https://github.com/ShafiyaBanu)
+GitHub: [@Jubeda](https://github.com/PamudurthyJubeda)
